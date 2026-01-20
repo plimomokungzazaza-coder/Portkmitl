@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="brand">Portfolio</div>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section id="hero" class="hero container">
+      <div class="hero-content">
+        <h1 class="hero-title">สวัสดีครับ, <br>กระผมนายจิรภัทร สร้อยจำปา</h1>
+        <p class="hero-subtitle">จากความสนใจด้านคอมพิวเตอร์ในตอนเด็กพัฒนาสู่การลงมือเขียนโปรแกรมและสร้างผลงาน เรียนรู้การพัฒนาเว็บไซต์และระบบผ่านค่าย การแข่งขัน และโครงงาน เป้าหมายของผมคือการเป็นนักพัฒนาที่พร้อมเติบโตในสายเทคโนโลยีสารสนเทศ</p>
+        <a href="#portfolio" class="btn btn-primary">ผลงานของผม</a>
+      </div>
+      <div class="hero-visual">
+        <img class="spline" src="./img/IMG_7596.jpg">
+      </div>
+    </section>
+
+    <section id="about" class="section container reveal">
+      <div class="section-header">
+        <h2>About Me</h2>
+        <p>ผมชื่อเล่นชื่อ ปลื้ม มีความสนใจด้านคอมพิวเตอร์และการพัฒนาเว็บไซต์มาตั้งแต่เด็กมีเป้าหมายในการศึกษาต่อด้าน เทคโนโลยีสารสนเทศ สจล. จากประสบการณ์การเข้าค่ายและกิจกรรมด้านเทคโนโลยี ผมมุ่งมั่นพัฒนาทักษะด้านการเขียนโปรแกรมและการออกแบบระบบ เพื่อเตรียมความพร้อมสู่ระดับมหาวิทยาลัย</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>ความสนใจ</h3>
+          <ul>
+            <li>Computer Engineering</li>
+            <li>Web Development</li>
+            <li>Programming</li>
+            <li>UX / UI Design</li>
+          </ul>
+        </div>
+        <div class="about-card">
+          <h3>แนวทางการเรียนรู้</h3>
+          <p>ผมเริ่มต้นจากความสนใจด้านคอมพิวเตอร์และผมพัฒนาโดยการลงมือทำจริงผ่านค่ายเช่น ToBeIT, CE Next Gen, การแข่งขันเช่น ศิลปหัตถกรรมนักเรียน และโครงงาน เช่น TCF Stroke Hero เรียนรู้จากพื้นฐานไปสู่การสร้างระบบ frontend, backend โดยใช้จุดแข็งของตัวเองเป็นหลัก ปรับปรุงจุดอ่อนของตัวและต่อยอดทักษะอย่างเพื่อเติบโตสู่สายเทคโนโลยีสารสนเทศ</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section container reveal">
+      <div class="section-header">
+        <h2>Portfolio</h2>
+        <p>ตัวอย่างผลงานหรือกิจกรรมด้านเว็บและโปรแกรม (คลิกที่รูปหรือปุ่มเพื่อดูรายละเอียดได้ครับ)</p>
+      </div>
+
+      <div class="grid">
+        <article class="card" data-project="project1">
+          <img src="./img/596466707_1466529955473031_7078041275709987021_n.jpg" alt="" class="card-img" />
+          <div class="card-body">
+            <h3 class="card-title">ศิลปหัตถกรรมนักเรียน ครั้งที่ 73</h3>
+            <p class="card-text">เข้าร่วมการแข่งขันการสร้าง Web Applications ระดับมัธยมศึกษาตอนปลาย ได้รับรางวัลเหรียญทองอันดับที่ 1 ระดับเขตพื้นที่การศึกษา จากการพัฒนาเว็บไซต์ระบบยืม–คืนหนังสือด้วย HTML, CSS, PHP และ SQL</p>
+            <button class="btn btn-outline">ดูรายละเอียด</button>
+          </div>
+        </article>
+
+        <article class="card" data-project="project2">
+          <img src="./img/C_108462.JPG" alt="e" class="card-img" />
+          <div class="card-body">
+            <h3 class="card-title">TCF Stroke Hero</h3>
+            <p class="card-text">เข้าร่วมโครงงาน TCF Stroke Hero 2025 พัฒนาเกมให้ความรู้เรื่องโรคหลอดเลือดสมองบนแพลตฟอร์ม Roblox โดยทีมผ่านเข้ารอบ 60 ทีมสุดท้าย และ 12 ทีมสุดท้ายระดับประเทศมีส่วนร่วมในการออกแบบแนวคิด เนื้อเรื่อง และ UX/UI พร้อมฝึกการเขียนโค้ดร่วมกับเพื่อนที่เป็น Dev เพื่อสร้างสื่อการเรียนรู้ที่นำไปใช้งานได้จริง</p>
+            <button class="btn btn-outline">ดูรายละเอียด</button>
+          </div>
+        </article>
+
+        <article class="card" data-project="project3">
+          <img src="./img/Screenshot 2026-01-20 100307.png" alt="" class="card-img" />
+          <div class="card-body">
+            <h3 class="card-title">Mini Hack by JWC13</h3>
+            <p class="card-text">ผ่านการคัดเลือกเข้าร่วม Mini Hackathon by JWC13 ในบทบาท Dev/Design พัฒนาเว็บเกม Drive the Brush ที่ให้ผู้ใช้วาดบน Canvas 3D เล่นเกม และแชร์ผลงานบนโซเชียลมีเดียหกิจกรรมนี้ช่วยพัฒนาทักษะการทำงานเป็นทีม การสื่อสาร การแก้ปัญหา</p>
+            <button class="btn btn-outline">ดูรายละเอียด</button>
+          </div>
+        </article>
+        
+        <article class="card" data-project="project4">
+          <img src="./img/DSCF1234.jpg" alt="" class="card-img" />
+          <div class="card-body">
+            <h3 class="card-title">Ce Next Gen</h3>
+            <p class="card-text">เข้าร่วมค่าย CE Next Gen สาย Web เรียนรู้การพัฒนาเว็บไซต์ด้วย HTML, CSS และ JavaScript พร้อมฝึกการทำงานแข่งกับเวลาและเข้าใจกระบวนการพัฒนาเว็บตั้งแต่แนวคิดจนถึงการลงมือทำ</p>
+            <button class="btn btn-outline">ดูรายละเอียด</button>
+          </div>
+        </article>
+
+        <article class="card" data-project="project5">
+          <img src="./img/tn.png" alt="" class="card-img" />
+          <div class="card-body">
+            <h3 class="card-title">TobeIT’69</h3>
+            <p class="card-text">เข้าร่วมกิจกรรม TobeIT’69 ของคณะเทคโนโลยีสารสนเทศ สจล. เรียนรู้ด้าน IT ผ่านเวิร์กชอป Git & GitHub, UX/UI ด้วย Figma และ AI จาก Kaggle ร่วมกิจกรรม Hackathon พัฒนาแนวคิดแอปดูแลผู้สูงอายุและผู้ป่วยอัลไซเมอร์ โดยผมรับหน้าที่ออกแบบ UX/UI เพื่อให้เหมาะสมกับการใช้งานของผู้สูงอายุ</p>
+            <button class="btn btn-outline">ดูรายละเอียด</button>
+          </div>
+        </article>
+
+        <article class="card" data-project="project6">
+          <img src="./img/727.jpg" alt="" class="card-img" />
+          <div class="card-body">
+            <h3 class="card-title">ศิลปหัตถกรรมนักเรียน ครั้งที่ 72</h3>
+            <p class="card-text">เข้าร่วมการแข่งขันการสร้าง Web Applications ระดับมัธยมศึกษาตอนปลาย และได้รับรางวัล เหรียญทองรองอันดับที่ 1 ระดับเขตพื้นที่การศึกษาพัฒนาเว็บไซต์ตามโจทย์ ร้านขายเครื่องดนตรี โดยใช้ HTML และ CSS ในการออกแบบและสร้างหน้าเว็บให้สามารถใช้งานได้</p>
+            <button class="btn btn-outline">ดูรายละเอียด</button>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="skills" class="section container reveal">
+      <div class="section-header">
+        <h2>Skills</h2>
+        <p>สิ่งที่ผมสามารถทำได้ในระดับพื้นฐานเพื่อสร้างเว็บและโปรเจ็กต์เล็กๆ</p>
+      </div>
+      <div class="capabilities">
+        <div class="cap">
+          <span class="cap-icon">💻</span>
+          <div>
+            <div class="cap-title">HTML</div>
+            <div class="cap-desc">สร้างโครงสร้างเว็บไซต์ จัดวางเนื้อหา และกำหนดองค์ประกอบพื้นฐานของหน้าเว็บ</div>
+          </div>
+        </div>
+        <div class="cap">
+          <span class="cap-icon">🎨</span>
+          <div>
+            <div class="cap-title">CSS</div>
+            <div class="cap-desc">ใช้ตกแต่งและจัดเลย์เอาต์เว็บไซต์ ปรับสี ฟอนต์ ขนาด และรองรับการแสดงผลบนหลายๆอุปกรณ์</div>
+          </div>
+        </div>
+        <div class="cap">
+          <span class="cap-icon">🧩</span>
+          <div>
+            <div class="cap-title">Flexbox/Grid</div>
+            <div class="cap-desc">ใช้จัด Layout เว็บไซต์ให้เป็นระเบียบ ยืดหยุ่น และรองรับหน้าจอหลายขนาด</div>
+          </div>
+        </div>
+        <div class="cap">
+          <span class="cap-icon">⚙️</span>
+          <div>
+            <div class="cap-title">JavaScript เบื้องต้น</div>
+            <div class="cap-desc">จัดการ DOM, Event, เปิด/ปิด Modal ภายในหน้าเดียว</div>
+          </div>
+        </div>
+        <div class="cap">
+          <span class="cap-icon">📱</span>
+          <div>
+            <div class="cap-title">PHP / SQL</div>
+            <div class="cap-desc">ใช้พัฒนา Back-end เชื่อมต่อฐานข้อมูล จัดเก็บและดึงข้อมูลมาแสดงผลบนเว็บไซต์</div>
+          </div>
+        </div>
+        <div class="cap">
+          <span class="cap-icon">🔗</span>
+          <div>
+            <div class="cap-title">Github</div>
+            <div class="cap-desc">ใช้จัดการเวอร์ชันของโค้ด สร้าง Repository และทำงานร่วมกับผู้อื่นเป็นทีม</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section container reveal">
+      <div class="section-header">
+        <h2>Contact</h2>
+        <p>ช่องทางติดต่อสำหรับสอบถามเพิ่มเติมหรือดูผลงานอื่น ๆ</p>
+      </div>
+      <div class="contact">
+        <a class="contact-item" href="https://www.instagram.com/kkpxn._/">IG: kkpxn._</a>
+        <a class="contact-item" href="https://github.com/plimomokungzazaza-coder" target="_blank" rel="noopener">GitHub: plimomokungzazaza-coder</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 Portfolio สำหรับสมัครเข้าคณะเทคโนโลยีสารสนเทศ สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง เท่านั้น</p>
+      </div>
+    </footer>
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <button id="modal-close" class="modal-close" aria-label="Close">×</button>
+        <div id="modal-body"></div>
+      </div>
+      <div class="modal-backdrop"></div>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
